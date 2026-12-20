@@ -1,24 +1,1117 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#60358a"><meta name="description" content="MTSCC — a public platform for science, technology, creativity, research and Islamic studies.">
-<title>MTSCC | Science, Technology & Islamic Studies</title>
-<style>
-:root{--purple:#60358a;--deep:#392052;--gold:#d5a93d;--ink:#20202a;--muted:#686574;--paper:#fff;--soft:#f6f2fa;--line:#e8e0ef}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}.top{background:var(--deep);color:white;font-size:.88rem}.top .wrap{display:flex;justify-content:space-between;gap:12px;padding:8px 0;flex-wrap:wrap}.nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}.navin{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:76px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--deep);line-height:1.15}.mark{width:48px;height:48px;border:2px solid var(--gold);border-radius:15px;display:grid;place-items:center;color:var(--purple);font-weight:900;font-size:1.05rem;background:var(--soft)}.brand small{display:block;font-size:.67rem;letter-spacing:.08em;color:var(--muted);font-weight:700;margin-top:4px}.links{display:flex;align-items:center;gap:22px;font-size:.92rem;font-weight:650}.links a:hover{color:var(--purple)}.actions{display:flex;gap:8px;align-items:center}.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--purple);border-radius:10px;padding:11px 17px;font-weight:750;background:var(--purple);color:#fff;cursor:pointer}.btn.alt{background:#fff;color:var(--purple)}.lang{border:1px solid var(--line);border-radius:9px;padding:9px;background:#fff;color:var(--ink)}.menu{display:none;background:none;border:0;font-size:1.5rem}.hero{background:radial-gradient(circle at 85% 18%,#f0e5fa 0 12%,transparent 13%),linear-gradient(130deg,#fbf8fe,#f4edf9);padding:76px 0 70px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:center}.eyebrow{color:var(--purple);font-weight:850;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.3rem,5vw,4.25rem);line-height:1.08;color:var(--deep);margin:13px 0 18px;letter-spacing:-.04em}.hero p{font-size:1.12rem;color:#575263;max-width:650px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.hero-art{min-height:330px;border:1px solid #e7d9f1;border-radius:28px;background:linear-gradient(145deg,#fff,#f0e5f8);display:grid;place-items:center;position:relative;box-shadow:0 18px 50px #3d20521a}.seal{width:210px;height:210px;border:5px double var(--gold);border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--deep);padding:22px;background:#fff9}.seal strong{font-size:2.6rem;line-height:1}.seal span{font-size:.75rem;font-weight:800;letter-spacing:.1em}.float{position:absolute;background:white;border:1px solid var(--line);border-radius:14px;padding:12px 15px;box-shadow:0 8px 24px #39205212;font-weight:750;color:var(--purple)}.f1{top:24px;left:20px}.f2{bottom:24px;right:18px}.section{padding:72px 0}.section.soft{background:var(--soft)}.head{text-align:center;max-width:720px;margin:0 auto 34px}.head h2{font-size:clamp(1.8rem,3vw,2.5rem);color:var(--deep);margin:6px 0 10px;line-height:1.2}.head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:23px;box-shadow:0 8px 25px #39205208}.ico{width:46px;height:46px;border-radius:13px;background:#f0e8f7;color:var(--purple);display:grid;place-items:center;font-size:1.35rem;margin-bottom:13px}.card h3{margin:0 0 7px;color:var(--deep)}.card p{margin:0;color:var(--muted);font-size:.94rem}.split{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.panel{background:linear-gradient(140deg,var(--deep),var(--purple));color:white;padding:30px;border-radius:22px}.panel h3{font-size:1.7rem;margin:0 0 10px}.panel p{color:#eee4f5}.ticks{padding:0;list-style:none}.ticks li{margin:12px 0}.ticks li:before{content:'✓';color:var(--gold);font-weight:900;margin-right:10px}.course{display:flex;flex-direction:column;gap:10px}.tag{display:inline-block;background:#f2eaf8;color:var(--purple);font-size:.75rem;font-weight:800;padding:4px 9px;border-radius:99px;width:max-content}.course a{margin-top:auto;color:var(--purple);font-weight:800}.cta{background:var(--deep);color:#fff;border-radius:22px;padding:36px;display:flex;align-items:center;justify-content:space-between;gap:24px}.cta h2{margin:0 0 7px}.cta p{margin:0;color:#e6dced}.cta .btn{background:var(--gold);border-color:var(--gold);color:#2c1a3d}.footer{background:#241632;color:#eee;padding:42px 0 20px}.footgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}.footer h3{color:#fff}.footer p,.footer a{color:#cfc3d8;font-size:.9rem}.footer a{display:block;margin:7px 0}.copy{border-top:1px solid #ffffff20;margin-top:26px;padding-top:16px;color:#bcaec8;font-size:.82rem}.notice{font-size:.82rem;color:#716b7a;margin-top:12px}.rtl{direction:rtl;text-align:right}.rtl .links{direction:rtl}.rtl .ticks li:before{margin:0 0 0 10px}@media(max-width:820px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}.hero-grid,.split{grid-template-columns:1fr}.hero{padding:52px 0}.hero-art{min-height:260px}.grid{grid-template-columns:repeat(2,1fr)}.footgrid{grid-template-columns:1fr 1fr}.cta{align-items:flex-start;flex-direction:column}}@media(max-width:540px){.grid{grid-template-columns:1fr}.footgrid{grid-template-columns:1fr}.brand{font-size:.9rem}.mark{width:42px;height:42px}.actions .btn{padding:9px 11px;font-size:.82rem}.section{padding:55px 0}.hero h1{font-size:2.5rem}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b25">
+  <meta name="description" content="Mustapha Technical Skills and Creativity Center for Science and Islamic Study — Learn, Innovate, Excel.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://sdk.minepi.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://socialchain.app https://backend.appstudio-u7cm9zhmha0ruwv8.piappengine.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+
+  <title>MTSCC | Learn • Innovate • Excel</title>
+
+  <script src="https://sdk.minepi.com/pi-sdk.js"></script>
+
+  <style>
+    :root {
+      --green: #123b30;
+      --green-dark: #0b2922;
+      --green-light: #eaf3ee;
+      --gold: #d6ad57;
+      --gold-light: #f7efd9;
+      --text: #26342e;
+      --muted: #68766f;
+      --white: #ffffff;
+      --background: #f7f9f7;
+      --border: #e1e9e3;
+      --shadow: 0 12px 35px rgba(15, 47, 37, .08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, select {
+      font: inherit;
+    }
+
+    .container {
+      width: min(1140px, 92%);
+      margin: auto;
+    }
+
+    .topbar {
+      background: var(--green-dark);
+      color: #e8eee9;
+      font-size: 13px;
+      padding: 9px 0;
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .navbar {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--green);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      font-size: 21px;
+      font-weight: 800;
+      flex-shrink: 0;
+      border: 2px solid var(--gold);
+    }
+
+    .brand-name {
+      color: var(--green);
+      font-weight: 800;
+      font-size: 15px;
+      line-height: 1.3;
+    }
+
+    .brand-subtitle {
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: .5px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 21px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #405148;
+    }
+
+    nav a:hover {
+      color: #a47b2d;
+    }
+
+    .language-select {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px;
+      background: white;
+      color: var(--green);
+      max-width: 115px;
+    }
+
+    .menu-button {
+      display: none;
+      border: 1px solid var(--border);
+      background: white;
+      padding: 8px 12px;
+      border-radius: 8px;
+      color: var(--green);
+      cursor: pointer;
+    }
+
+    .hero {
+      background:
+        radial-gradient(circle at 85% 15%, rgba(214,173,87,.17), transparent 27%),
+        linear-gradient(120deg, #0b2922, #174b3b);
+      color: white;
+      padding: 78px 0;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.4fr .8fr;
+      align-items: center;
+      gap: 45px;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 52px);
+      line-height: 1.13;
+      max-width: 720px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      color: #e1eae4;
+      max-width: 650px;
+      font-size: 16px;
+      margin-bottom: 27px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 0;
+      border-radius: 8px;
+      padding: 12px 19px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .button-primary {
+      background: var(--gold);
+      color: #172b21;
+    }
+
+    .button-primary:hover {
+      background: #e6c578;
+      transform: translateY(-2px);
+    }
+
+    .button-outline {
+      border: 1px solid rgba(255,255,255,.55);
+      color: white;
+      background: transparent;
+    }
+
+    .hero-panel {
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.17);
+      padding: 28px;
+      border-radius: 16px;
+      backdrop-filter: blur(5px);
+    }
+
+    .hero-panel h3 {
+      color: var(--gold);
+      margin-bottom: 13px;
+      font-size: 18px;
+    }
+
+    .hero-panel p {
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .hero-panel .motto {
+      font-weight: 800;
+      color: white;
+      margin-top: 17px;
+      letter-spacing: .5px;
+    }
+
+    section {
+      padding: 70px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 38px;
+    }
+
+    .section-heading .eyebrow {
+      color: #a47b2d;
+    }
+
+    .section-heading h2 {
+      color: var(--green);
+      font-size: clamp(25px, 4vw, 34px);
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .info-card {
+      background: white;
+      padding: 28px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .info-card h3 {
+      color: var(--green);
+      margin-bottom: 12px;
+      font-size: 20px;
+    }
+
+    .info-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .division-grid, .department-grid, .research-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .division-card {
+      background: white;
+      border-radius: 15px;
+      border: 1px solid var(--border);
+      padding: 30px;
+      box-shadow: var(--shadow);
+      border-top: 4px solid var(--gold);
+    }
+
+    .division-number {
+      color: #b68a37;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 1px;
+    }
+
+    .division-card h3 {
+      color: var(--green);
+      font-size: 22px;
+      margin: 12px 0;
+    }
+
+    .division-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .department-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .department-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 21px;
+      min-height: 130px;
+      transition: .2s;
+    }
+
+    .department-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+      border-color: var(--gold);
+    }
+
+    .department-card h3 {
+      font-size: 15px;
+      color: var(--green);
+      margin-bottom: 7px;
+    }
+
+    .department-card p {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .soft-section {
+      background: var(--green-light);
+    }
+
+    .research-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .research-card {
+      padding: 22px;
+      border-radius: 12px;
+      background: white;
+      border: 1px solid #dce9df;
+    }
+
+    .research-card h3 {
+      color: var(--green);
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .research-card p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .levels {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .level {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+      text-align: center;
+      color: var(--green);
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    .notice {
+      background: var(--gold-light);
+      border: 1px solid #ead8a9;
+      color: #59451e;
+      border-radius: 10px;
+      padding: 15px 18px;
+      font-size: 13px;
+      margin-top: 24px;
+    }
+
+    .pi-section {
+      background: linear-gradient(120deg, #102d25, #174638);
+      color: white;
+    }
+
+    .pi-section .section-heading h2 {
+      color: white;
+    }
+
+    .pi-section .section-heading p {
+      color: #d5e2da;
+    }
+
+    .login-card {
+      max-width: 540px;
+      margin: auto;
+      padding: 30px;
+      background: white;
+      color: var(--text);
+      border-radius: 16px;
+      box-shadow: 0 15px 45px rgba(0,0,0,.18);
+      text-align: center;
+    }
+
+    .pi-symbol {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 15px;
+      background: #f4e7c7;
+      color: #8a641f;
+      font-size: 28px;
+      font-weight: 900;
+    }
+
+    .login-card h3 {
+      color: var(--green);
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+
+    .login-card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .pi-button {
+      width: 100%;
+      background: var(--gold);
+      color: #172b21;
+      padding: 14px;
+      font-size: 15px;
+    }
+
+    .pi-button:disabled {
+      opacity: .6;
+      cursor: wait;
+    }
+
+    .login-status {
+      display: block;
+      min-height: 24px;
+      margin-top: 15px;
+      font-size: 13px;
+      color: var(--muted);
+      overflow-wrap: anywhere;
+    }
+
+    .login-status.error {
+      color: #b42318;
+    }
+
+    .login-status.success {
+      color: #187044;
+    }
+
+    .student-details {
+      display: none;
+      text-align: left;
+      background: var(--green-light);
+      border-radius: 10px;
+      padding: 15px;
+      margin-top: 16px;
+      font-size: 14px;
+    }
+
+    footer {
+      background: #091e19;
+      color: #d4dfd8;
+      padding: 40px 0 20px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 30px;
+      margin-bottom: 30px;
+    }
+
+    footer h3, footer h4 {
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+
+    footer p, footer a {
+      color: #c1d0c7;
+      font-size: 13px;
+    }
+
+    footer a:hover {
+      color: white;
+    }
+
+    .footer-links {
+      display: grid;
+      gap: 7px;
+    }
+
+    .copyright {
+      border-top: 1px solid rgba(255,255,255,.13);
+      padding-top: 17px;
+      text-align: center;
+      font-size: 12px;
+      color: #9fb1a6;
+    }
+
+    [dir="rtl"] {
+      text-align: right;
+    }
+
+    @media (max-width: 850px) {
+      nav {
+        display: none;
+        position: absolute;
+        top: 82px;
+        left: 0;
+        right: 0;
+        background: white;
+        padding: 20px 4%;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav.open {
+        display: flex;
+      }
+
+      .menu-button {
+        display: inline-block;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .department-grid, .research-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 580px) {
+      .hero {
+        padding: 55px 0;
+      }
+
+      section {
+        padding: 52px 0;
+      }
+
+      .about-grid, .division-grid, .department-grid,
+      .research-grid, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .levels {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .brand-name {
+        font-size: 12px;
+      }
+
+      .brand-mark {
+        width: 42px;
+        height: 42px;
+      }
+
+      .login-card {
+        padding: 23px 18px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<div class="top"><div class="wrap"><span data-en="A centre for knowledge, discovery and responsible innovation" data-ha="Cibiyar ilimi, bincike da kirkire-kirkire cikin alhaki" data-ar="مركز للمعرفة والاكتشاف والابتكار المسؤول">A centre for knowledge, discovery and responsible innovation</span><span>English · Hausa · العربية</span></div></div>
-<header class="nav"><div class="wrap navin"><a class="brand" href="#home"><span class="mark">MTS</span><span>MTSCC<small>SCIENCE & ISLAMIC STUDY</small></span></a><nav class="links" id="links"><a href="#about" data-en="About" data-ha="Game da mu" data-ar="من نحن">About</a><a href="#departments" data-en="Departments" data-ha="Sassa" data-ar="الأقسام">Departments</a><a href="#learning" data-en="Learning" data-ha="Koyo" data-ar="التعلم">Learning</a><a href="#research" data-en="Research" data-ha="Bincike" data-ar="البحث">Research</a><a href="#contact" data-en="Contact" data-ha="Tuntuɓa" data-ar="اتصل بنا">Contact</a></nav><div class="actions"><select class="lang" id="lang" aria-label="Language"><option value="en">EN</option><option value="ha">HA</option><option value="ar">AR</option></select><a class="btn" href="#learning" data-en="Explore" data-ha="Bincika" data-ar="استكشف">Explore</a><button class="menu" id="menu" aria-label="Open menu">☰</button></div></div></header>
-<main id="home"><section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow" data-en="Education · Research · Innovation" data-ha="Ilimi · Bincike · Kirkire-kirkire" data-ar="التعليم · البحث · الابتكار">Education · Research · Innovation</div><h1 data-en="Knowledge that inspires. Skills that build the future." data-ha="Ilimin da ke zaburarwa. Kwarewar da ke gina gaba." data-ar="معرفة تلهم، ومهارات تبني المستقبل.">Knowledge that inspires. Skills that build the future.</h1><p data-en="Mustapha Technical Skills and Creativity Center for Science and Islamic Study (MTSCC) is a learning and innovation initiative bringing together technical education, scientific inquiry, creativity and Islamic knowledge." data-ha="Cibiyar Mustapha ta Kwarewar Fasaha da Kirkire-kirkire don Kimiyya da Karatun Musulunci (MTSCC) shiri ne na koyo da kirkire-kirkire da ke hada ilimin fasaha, binciken kimiyya, kirkire-kirkire da ilimin Musulunci." data-ar="مركز مصطفى للمهارات التقنية والإبداع لدراسة العلوم والدراسات الإسلامية (MTSCC) مبادرة تعليمية وابتكارية تجمع بين التعليم التقني والبحث العلمي والإبداع والمعرفة الإسلامية.">Mustapha Technical Skills and Creativity Center for Science and Islamic Study (MTSCC) is a learning and innovation initiative bringing together technical education, scientific inquiry, creativity and Islamic knowledge.</p><div class="hero-actions"><a class="btn" href="#departments" data-en="Discover MTSCC" data-ha="Koyi game da MTSCC" data-ar="اكتشف MTSCC">Discover MTSCC</a><a class="btn alt" href="#about" data-en="Our mission" data-ha="Manufarmu" data-ar="رسالتنا">Our mission</a></div><div class="notice">Public information portal · Learning and registration services are being developed.</div></div><div class="hero-art" aria-label="MTSCC institutional emblem concept"><span class="float f1">SCIENCE & TECHNOLOGY</span><div class="seal"><strong>MTSCC</strong><span>KNOWLEDGE · SKILLS · CHARACTER</span><span>علم · مهارة · أخلاق</span></div><span class="float f2">CREATIVITY • RESEARCH</span></div></div></section>
-<section class="section" id="about"><div class="wrap split"><div><div class="eyebrow">ABOUT MTSCC</div><h2 style="color:var(--deep);font-size:2.25rem;line-height:1.2" data-en="Learning across disciplines, guided by purpose." data-ha="Koyo a fannoni daban-daban bisa manufa." data-ar="تعلم متعدد التخصصات تحكمه رسالة واضحة.">Learning across disciplines, guided by purpose.</h2><p style="color:var(--muted)" data-en="MTSCC aims to provide a welcoming environment where learners, educators and researchers can develop practical abilities, explore scientific questions, create useful solutions and deepen their understanding of Islamic studies." data-ha="MTSCC na da niyyar samar da muhalli mai kyau inda masu koyo, malamai da masu bincike za su bunkasa kwarewa, binciken kimiyya, kirkirar mafita mai amfani da zurfafa fahimtar karatun Musulunci." data-ar="يهدف MTSCC إلى توفير بيئة تعليمية مرحبة تساعد المتعلمين والمعلمين والباحثين على تطوير المهارات العملية واستكشاف الأسئلة العلمية وابتكار الحلول وتعميق فهم الدراسات الإسلامية.">MTSCC aims to provide a welcoming environment where learners, educators and researchers can develop practical abilities, explore scientific questions, create useful solutions and deepen their understanding of Islamic studies.</p><p style="color:var(--muted)"><b>Vision:</b> To nurture knowledgeable, skilled, ethical and creative people who contribute positively to society.</p><p style="color:var(--muted)"><b>Mission:</b> To connect education, practical training, scientific research, innovation and Islamic learning through accessible programmes and collaboration.</p></div><div class="panel"><h3>Our guiding values</h3><ul class="ticks"><li>Knowledge and lifelong learning</li><li>Integrity and responsibility</li><li>Scientific curiosity and evidence</li><li>Creativity and practical problem-solving</li><li>Respect, service and ethical conduct</li></ul></div></div></section>
-<section class="section soft" id="departments"><div class="wrap"><div class="head"><div class="eyebrow">OUR INSTITUTION</div><h2>Departments & Centres</h2><p>Connected areas of learning, research and practical development.</p></div><div class="grid"><article class="card"><div class="ico">⌘</div><h3>Technology & Computing</h3><p>Computer science, software development, artificial intelligence, networking and cybersecurity.</p></article><article class="card"><div class="ico">⚛</div><h3>Science & Engineering</h3><p>Physics, mathematics, engineering foundations, experiments and applied scientific learning.</p></article><article class="card"><div class="ico">☼</div><h3>Islamic Studies</h3><p>Qur’an, Hadith, Arabic, Islamic history, ethics and foundational Islamic knowledge.</p></article><article class="card"><div class="ico">✦</div><h3>Creativity & Innovation</h3><p>Invention, design thinking, prototyping, entrepreneurship and practical problem-solving.</p></article><article class="card"><div class="ico">⌕</div><h3>Research Centre</h3><p>Research methods, project development, scientific writing and responsible collaboration.</p></article><article class="card"><div class="ico">▤</div><h3>Digital Academy & Library</h3><p>Learning resources, guided courses, skills development and a growing digital knowledge library.</p></article></div></div></section>
-<section class="section" id="learning"><div class="wrap"><div class="head"><div class="eyebrow">LEARNING PATHWAYS</div><h2>Build knowledge. Develop practical skills.</h2><p>Illustrative subject areas for future MTSCC programmes. Course enrolment will open after programme details are approved.</p></div><div class="grid"><article class="card course"><span class="tag">TECHNOLOGY</span><h3>Cybersecurity Fundamentals</h3><p>Digital safety, networks, operating systems and defensive security practices.</p><a href="#contact">Programme information →</a></article><article class="card course"><span class="tag">SCIENCE</span><h3>Physics & Scientific Thinking</h3><p>Core concepts, observation, experimentation and evidence-based reasoning.</p><a href="#contact">Programme information →</a></article><article class="card course"><span class="tag">ISLAMIC STUDIES</span><h3>Arabic & Islamic Foundations</h3><p>Structured study of Arabic language and introductory Islamic subjects.</p><a href="#contact">Programme information →</a></article></div></div></section>
-<section class="section soft" id="research"><div class="wrap split"><div><div class="eyebrow">RESEARCH & INNOVATION</div><h2 style="color:var(--deep);font-size:2.2rem;line-height:1.2">Turn questions into responsible discoveries.</h2><p style="color:var(--muted)">MTSCC intends to support research literacy, project-based learning, invention development and collaboration across science, engineering, technology and society.</p><p style="color:var(--muted)">Research activities will be guided by safety, integrity, documentation, evidence and respect for people and the environment.</p></div><div class="card"><div class="ico">⌬</div><h3>Research project pathway</h3><ul class="ticks"><li>Identify a problem or research question</li><li>Review existing knowledge</li><li>Develop a safe method and plan</li><li>Record observations and results</li><li>Evaluate, document and share findings</li></ul></div></div></section>
-<section class="section" id="contact"><div class="wrap"><div class="cta"><div><h2>Be part of the MTSCC learning community.</h2><p>Public programme information and participation updates will be published here.</p></div><a class="btn" href="mailto:info@mtscc.example?subject=MTSCC%20Enquiry">Make an enquiry</a></div><p class="notice">The email address above is a temporary placeholder. Replace it with an official MTSCC contact address before public launch. MTSCC programme availability, accreditation and certification status must be confirmed before making any formal claims.</p></div></section></main>
-<footer class="footer"><div class="wrap"><div class="footgrid"><div><div class="brand" style="color:white"><span class="mark">MTS</span><span style="color:white">MTSCC<small style="color:#cfc3d8">SCIENCE & ISLAMIC STUDY</small></span></div><p>Mustapha Technical Skills and Creativity Center for Science and Islamic Study.</p></div><div><h3>Explore</h3><a href="#about">About MTSCC</a><a href="#departments">Departments</a><a href="#learning">Learning pathways</a><a href="#research">Research</a></div><div><h3>Languages</h3><p>English · Hausa · Arabic</p><h3>Platform</h3><p>Public information portal — initial development release.</p></div></div><div class="copy">© <span id="year"></span> MTSCC. Institutional information is subject to official confirmation and updates.</div></div></footer>
-<script>
-const lang=document.getElementById('lang');function setLang(v){document.documentElement.lang=v;document.body.classList.toggle('rtl',v==='ar');document.querySelectorAll('[data-'+v+']').forEach(el=>el.textContent=el.getAttribute('data-'+v));}lang.addEventListener('change',e=>setLang(e.target.value));document.getElementById('menu').addEventListener('click',()=>document.getElementById('links').classList.toggle('open'));document.querySelectorAll('#links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('links').classList.remove('open')));document.getElementById('year').textContent=new Date().getFullYear();
-</script>
-</body></html>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Knowledge • Innovation • Excellence</span>
+      <span>English | Hausa | العربية</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container navbar">
+      <a class="brand" href="#home" aria-label="MTSCC Home">
+        <div class="brand-mark">M</div>
+        <div>
+          <div class="brand-name">MTSCC</div>
+          <div class="brand-subtitle">SCIENCE • TECHNOLOGY • ISLAMIC STUDY</div>
+        </div>
+      </a>
+
+      <nav id="mainNav">
+        <a href="#home" data-en="Home" data-ha="Gida" data-ar="الرئيسية">Home</a>
+        <a href="#about" data-en="About" data-ha="Game da Mu" data-ar="من نحن">About</a>
+        <a href="#divisions" data-en="Divisions" data-ha="Rassa" data-ar="الأقسام">Divisions</a>
+        <a href="#departments" data-en="Departments" data-ha="Sassa" data-ar="التخصصات">Departments</a>
+        <a href="#research" data-en="Research" data-ha="Bincike" data-ar="البحث العلمي">Research</a>
+        <a href="#pi-login" data-en="Student Login" data-ha="Shiga Dalibi" data-ar="دخول الطالب">Student Login</a>
+        <select class="language-select" id="languageSelect" aria-label="Choose language">
+          <option value="en">English</option>
+          <option value="ha">Hausa</option>
+          <option value="ar">العربية</option>
+        </select>
+      </nav>
+
+      <button class="menu-button" id="menuButton" type="button" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow" data-en="Welcome to MTSCC" data-ha="Barka da zuwa MTSCC" data-ar="مرحباً بكم في MTSCC">Welcome to MTSCC</div>
+          <h1 data-en="Mustapha Technical Skills and Creativity Center for Science and Islamic Study" data-ha="Cibiyar Mustapha ta Kwarewar Fasaha da Ƙirƙira don Kimiyya da Nazarin Musulunci" data-ar="مركز مصطفى للمهارات التقنية والإبداع للعلوم والدراسات الإسلامية">
+            Mustapha Technical Skills and Creativity Center for Science and Islamic Study
+          </h1>
+          <p data-en="A learning and innovation initiative focused on scientific knowledge, technology, professional skills, creativity, research and Islamic studies." data-ha="Wata cibiyar koyo da ƙirƙira da ta mayar da hankali kan ilimin kimiyya, fasaha, ƙwarewar sana'a, bincike da karatun Musulunci." data-ar="مبادرة تعليمية وابتكارية تهتم بالعلوم والتكنولوجيا والمهارات المهنية والإبداع والبحث والدراسات الإسلامية.">
+            A learning and innovation initiative focused on scientific knowledge, technology, professional skills, creativity, research and Islamic studies.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#divisions" data-en="Explore MTSCC" data-ha="Binciki MTSCC" data-ar="اكتشف MTSCC">Explore MTSCC</a>
+            <a class="button button-outline" href="#pi-login" data-en="Pi Student Sign-in" data-ha="Shiga da Pi" data-ar="تسجيل الدخول عبر Pi">Pi Student Sign-in</a>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <h3>MTSCC</h3>
+          <p data-en="A centre dedicated to learning, practical skills, scientific investigation, technological creativity and the pursuit of beneficial knowledge." data-ha="Cibiyar da ta himmatu wajen ilimi, ƙwarewar aiki, binciken kimiyya, ƙirƙirar fasaha da neman ilimi mai amfani." data-ar="مركز مكرس للتعلم والمهارات العملية والبحث العلمي والإبداع التقني وطلب العلم النافع.">
+            A centre dedicated to learning, practical skills, scientific investigation, technological creativity and the pursuit of beneficial knowledge.
+          </p>
+          <p class="motto">LEARN • INNOVATE • EXCEL</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Who We Are</div>
+          <h2 data-en="About Our Institution" data-ha="Game da Cibiyarmu" data-ar="عن مؤسستنا">About Our Institution</h2>
+          <p data-en="Building knowledge, developing practical abilities and encouraging responsible innovation." data-ha="Gina ilimi, haɓaka ƙwarewar aiki da ƙarfafa ƙirƙira mai amfani." data-ar="بناء المعرفة وتنمية المهارات العملية وتشجيع الابتكار المسؤول.">
+            Building knowledge, developing practical abilities and encouraging responsible innovation.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="info-card">
+            <h3 data-en="Our Vision" data-ha="Manufarmu ta Gaba" data-ar="رؤيتنا">Our Vision</h3>
+            <p data-en="To become a respected centre for scientific education, technological innovation, professional development, research, creativity and Islamic studies." data-ha="Zama cibiyar da ake girmamawa wajen ilimin kimiyya, ƙirƙirar fasaha, haɓaka sana'o'i, bincike da karatun Musulunci." data-ar="أن نصبح مركزاً مرموقاً للتعليم العلمي والابتكار التقني والتطوير المهني والبحث والدراسات الإسلامية.">
+              To become a respected centre for scientific education, technological innovation, professional development, research, creativity and Islamic studies.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3 data-en="Our Mission" data-ha="Manufarmu" data-ar="رسالتنا">Our Mission</h3>
+            <p data-en="To promote accessible learning, practical technical capabilities, scientific investigation, ethical conduct and positive contributions to society." data-ha="Inganta ilimi mai sauƙin samu, ƙwarewar fasaha, binciken kimiyya, ɗabi'a nagari da gudummawa ga al'umma." data-ar="تعزيز التعليم المتاح والقدرات التقنية العملية والبحث العلمي والأخلاق والمساهمة الإيجابية في المجتمع.">
+              To promote accessible learning, practical technical capabilities, scientific investigation, ethical conduct and positive contributions to society.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3 data-en="Our Values" data-ha="Ƙimominmu" data-ar="قيمنا">Our Values</h3>
+            <p data-en="Knowledge, integrity, Islamic ethics, creativity, innovation, discipline, accountability, independent thinking and community development." data-ha="Ilimi, gaskiya, ɗabi'ar Musulunci, ƙirƙira, ladabi, riƙon amana, tunani mai zaman kansa da ci gaban al'umma." data-ar="المعرفة والنزاهة والأخلاق الإسلامية والإبداع والابتكار والانضباط والمساءلة وتنمية المجتمع.">
+              Knowledge, integrity, Islamic ethics, creativity, innovation, discipline, accountability, independent thinking and community development.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3 data-en="Our Learning Approach" data-ha="Hanyar Koyarwarmu" data-ar="منهجنا التعليمي">Our Learning Approach</h3>
+            <p data-en="A combination of structured lessons, practical exercises, independent study, research projects, experimentation and responsible use of technology." data-ha="Haɗa darussa, atisayen aiki, karatu na kai, ayyukan bincike, gwaje-gwaje da amfani da fasaha cikin tsari." data-ar="الجمع بين الدروس المنظمة والتطبيقات العملية والدراسة المستقلة والمشاريع البحثية والتجارب والاستخدام المسؤول للتكنولوجيا.">
+              A combination of structured lessons, practical exercises, independent study, research projects, experimentation and responsible use of technology.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft-section" id="divisions">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Academic Structure</div>
+          <h2 data-en="Our Two Main Divisions" data-ha="Manyan Rassanmu Biyu" data-ar="القسمان الرئيسيان">Our Two Main Divisions</h2>
+          <p data-en="Two complementary areas of learning that promote knowledge, responsibility and human development." data-ha="Manyan fannoni biyu masu haɗin kai wajen haɓaka ilimi, ɗabi'a da ci gaban ɗan Adam." data-ar="مجالان متكاملان للتعلم يعززان المعرفة والمسؤولية والتنمية الإنسانية.">
+            Two complementary areas of learning that promote knowledge, responsibility and human development.
+          </p>
+        </div>
+
+        <div class="division-grid">
+          <article class="division-card">
+            <div class="division-number">DIVISION 01</div>
+            <h3 data-en="Science, Technology and Professional Development" data-ha="Kimiyya, Fasaha da Haɓaka Sana'o'i" data-ar="العلوم والتكنولوجيا والتطوير المهني">Science, Technology and Professional Development</h3>
+            <p data-en="Computer science, cybersecurity, artificial intelligence, engineering, renewable energy, mathematics, digital finance, scientific research and practical professional skills." data-ha="Kimiyyar kwamfuta, tsaron yanar gizo, basirar wucin gadi, injiniyanci, makamashi mai sabuntawa, lissafi, kuɗin dijital, binciken kimiyya da ƙwarewar sana'a." data-ar="علوم الحاسوب والأمن السيبراني والذكاء الاصطناعي والهندسة والطاقة المتجددة والرياضيات والتمويل الرقمي والبحث العلمي والمهارات المهنية العملية.">
+              Computer science, cybersecurity, artificial intelligence, engineering, renewable energy, mathematics, digital finance, scientific research and practical professional skills.
+            </p>
+          </article>
+
+          <article class="division-card">
+            <div class="division-number">DIVISION 02</div>
+            <h3 data-en="Islamic Studies and Civilisation" data-ha="Nazarin Musulunci da Wayewar Kai" data-ar="الدراسات الإسلامية والحضارة">Islamic Studies and Civilisation</h3>
+            <p data-en="Qur'anic studies, Hadith, Islamic jurisprudence, Tawheed, Arabic language, Islamic history, ethics, civilisation and scholarly research." data-ha="Nazarin Alƙur'ani, Hadisi, Fiqhu, Tauhidi, harshen Larabci, tarihin Musulunci, ɗabi'a da bincike." data-ar="القرآن الكريم والحديث والفقه والعقيدة واللغة العربية والتاريخ الإسلامي والأخلاق والحضارة والبحث العلمي.">
+              Qur'anic studies, Hadith, Islamic jurisprudence, Tawheed, Arabic language, Islamic history, ethics, civilisation and scholarly research.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="departments">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Areas of Study</div>
+          <h2 data-en="Academic Departments" data-ha="Sassan Karatu" data-ar="الأقسام الأكاديمية">Academic Departments</h2>
+          <p data-en="Proposed academic and professional subject areas within the MTSCC structure." data-ha="Fannon karatu da sana'o'i da aka tsara a cikin tsarin MTSCC." data-ar="المجالات الأكاديمية والمهنية المقترحة ضمن هيكل MTSCC.">
+            Proposed academic and professional subject areas within the MTSCC structure.
+          </p>
+        </div>
+
+        <div class="department-grid">
+          <article class="department-card"><h3>Computer Science</h3><p>Computing, algorithms and digital systems.</p></article>
+          <article class="department-card"><h3>Cybersecurity</h3><p>Defensive security, networks and digital protection.</p></article>
+          <article class="department-card"><h3>Software Engineering</h3><p>Software design, development and testing.</p></article>
+          <article class="department-card"><h3>Artificial Intelligence</h3><p>Machine learning and intelligent systems.</p></article>
+          <article class="department-card"><h3>Physics and Applied Sciences</h3><p>Physical principles, measurement and experimentation.</p></article>
+          <article class="department-card"><h3>Chemistry and Biological Sciences</h3><p>Scientific foundations and laboratory studies.</p></article>
+          <article class="department-card"><h3>Electrical and Electronics Engineering</h3><p>Circuits, electronics and electrical systems.</p></article>
+          <article class="department-card"><h3>Mechanical Engineering</h3><p>Machines, mechanisms and engineering design.</p></article>
+          <article class="department-card"><h3>Civil Engineering</h3><p>Construction and infrastructure technology.</p></article>
+          <article class="department-card"><h3>Renewable Energy</h3><p>Solar systems and sustainable energy.</p></article>
+          <article class="department-card"><h3>Robotics and Automation</h3><p>Control systems and intelligent machines.</p></article>
+          <article class="department-card"><h3>Agricultural Technology</h3><p>Modern agriculture and applied innovation.</p></article>
+          <article class="department-card"><h3>Blockchain and Digital Finance</h3><p>Blockchain systems and digital financial literacy.</p></article>
+          <article class="department-card"><h3>Mathematics and Data Science</h3><p>Mathematical methods and data analysis.</p></article>
+          <article class="department-card"><h3>Scientific Research and Innovation</h3><p>Research methods and project development.</p></article>
+          <article class="department-card"><h3>Qur'anic and Hadith Studies</h3><p>Textual study and Islamic scholarship.</p></article>
+          <article class="department-card"><h3>Fiqh and Islamic Creed</h3><p>Jurisprudence and foundational beliefs.</p></article>
+          <article class="department-card"><h3>Arabic Language and Islamic History</h3><p>Language, literature, history and civilisation.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft-section">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Learning Pathways</div>
+          <h2 data-en="Learning and Development Levels" data-ha="Matakan Koyo da Ci Gaba" data-ar="مستويات التعلم والتطوير">Learning and Development Levels</h2>
+          <p data-en="A proposed progression for structured learning and practical development." data-ha="Tsarin matakan ci gaba don koyo da ƙwarewar aiki." data-ar="مسار مقترح للتعلم المنظم والتطوير العملي.">
+            A proposed progression for structured learning and practical development.
+          </p>
+        </div>
+
+        <div class="levels">
+          <div class="level">Foundation</div>
+          <div class="level">Intermediate</div>
+          <div class="level">Advanced</div>
+          <div class="level">Professional / Research</div>
+        </div>
+
+        <div class="notice">
+          These are proposed learning levels. They do not represent accredited degrees, professional licences or officially approved qualifications. Programme availability and recognition must be confirmed separately.
+        </div>
+      </div>
+    </section>
+
+    <section id="research">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Research and Innovation</div>
+          <h2 data-en="Research Areas" data-ha="Fannon Bincike" data-ar="مجالات البحث">Research Areas</h2>
+          <p data-en="Encouraging investigation, experimentation, responsible innovation and evidence-based conclusions." data-ha="Ƙarfafa bincike, gwaji, ƙirƙira mai alhaki da sakamako bisa hujja." data-ar="تشجيع البحث والتجريب والابتكار المسؤول والاستنتاجات القائمة على الأدلة.">
+            Encouraging investigation, experimentation, responsible innovation and evidence-based conclusions.
+          </p>
+        </div>
+
+        <div class="research-grid">
+          <article class="research-card"><h3>Renewable Energy</h3><p>Solar technology, energy storage and sustainable power systems.</p></article>
+          <article class="research-card"><h3>Artificial Intelligence</h3><p>Intelligent applications, automation and responsible AI.</p></article>
+          <article class="research-card"><h3>Cybersecurity</h3><p>Defensive security, privacy and secure digital infrastructure.</p></article>
+          <article class="research-card"><h3>Engineering Innovation</h3><p>Mechanical systems, electronics and practical prototypes.</p></article>
+          <article class="research-card"><h3>Agricultural Technology</h3><p>Modern farming systems and sustainable food production.</p></article>
+          <article class="research-card"><h3>Blockchain and Digital Finance</h3><p>Distributed systems, digital payments and financial technology.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pi-section" id="pi-login">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Pi Network Integration</div>
+          <h2 data-en="MTSCC Student Access" data-ha="Shigar Daliban MTSCC" data-ar="دخول طلاب MTSCC">MTSCC Student Access</h2>
+          <p data-en="Use Pi Browser and your Pi Network account to authenticate, where the integration is available." data-ha="Yi amfani da Pi Browser da asusunka na Pi Network don tantance shiga, idan tsarin ya samu." data-ar="استخدم متصفح Pi وحساب Pi Network للتحقق من الهوية عند توفر التكامل.">
+            Use Pi Browser and your Pi Network account to authenticate, where the integration is available.
+          </p>
+        </div>
+
+        <div class="login-card">
+          <div class="pi-symbol">π</div>
+          <h3 data-en="Sign in with Pi Network" data-ha="Shiga da Pi Network" data-ar="تسجيل الدخول عبر Pi Network">Sign in with Pi Network</h3>
+          <p data-en="Authenticate using your Pi account. Your session is held in memory for this browser page only." data-ha="Tabbatar da shiga ta asusun Pi. Ana riƙe zaman shiga a ƙwaƙwalwar shafin kawai." data-ar="سجّل الدخول باستخدام حساب Pi. يتم الاحتفاظ بالجلسة في ذاكرة الصفحة فقط.">
+            Authenticate using your Pi account. Your session is held in memory for this browser page only.
+          </p>
+
+          <button class="button pi-button" id="piLoginButton" type="button">
+            Sign in with Pi
+          </button>
+
+          <button class="button" id="piLogoutButton" type="button" style="display:none; margin:12px auto 0; background:#e8eee9; color:#123b30;">
+            Sign out
+          </button>
+
+          <span class="login-status" id="loginStatus" role="status" aria-live="polite">
+            Ready. Open this application in Pi Browser to sign in.
+          </span>
+
+          <div class="student-details" id="studentDetails">
+            <strong>Authenticated student</strong>
+            <p id="studentUsername"></p>
+            <p id="studentUid"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>MTSCC</h3>
+          <p>Mustapha Technical Skills and Creativity Center for Science and Islamic Study.</p>
+          <p style="margin-top:12px; color:#d6ad57; font-weight:800;">LEARN • INNOVATE • EXCEL</p>
+        </div>
+
+        <div>
+          <h4>Explore</h4>
+          <div class="footer-links">
+            <a href="#about">About MTSCC</a>
+            <a href="#divisions">Academic Divisions</a>
+            <a href="#departments">Departments</a>
+            <a href="#research">Research</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Learning Languages</h4>
+          <div class="footer-links">
+            <span>English</span>
+            <span>Hausa</span>
+            <span>Arabic</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright">
+        © <span id="currentYear"></span> MTSCC. Learn • Innovate • Excel.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    "use strict";
+
+    const PI_LOGIN_URL =
+      "https://backend.appstudio-u7cm9zhmha0ruwv8.piappengine.com/pi/auth/v1/login";
+
+    const loginButton = document.getElementById("piLoginButton");
+    const logoutButton = document.getElementById("piLogoutButton");
+    const loginStatus = document.getElementById("loginStatus");
+    const studentDetails = document.getElementById("studentDetails");
+    const studentUsername = document.getElementById("studentUsername");
+    const studentUid = document.getElementById("studentUid");
+
+    let piReady = false;
+    let authenticationInProgress = false;
+    let sessionToken = null;
+    let authenticatedUser = null;
+
+    // Prevent an access token from being exchanged more than once
+    // during this page session.
+    const exchangedAccessTokens = new Set();
+
+    function setStatus(message, type = "") {
+      loginStatus.textContent = message;
+      loginStatus.className = "login-status" + (type ? " " + type : "");
+    }
+
+    function onIncompletePaymentFound(payment) {
+      // Do not process or complete payments in this authentication callback.
+      // This callback only reports that an incomplete payment was found.
+      console.info("Pi reported an incomplete payment.", payment);
+      setStatus("Your Pi account has an incomplete payment. Please resolve it through the appropriate Pi payment process.", "error");
+    }
+
+    async function initializePi() {
+      if (!window.Pi || typeof window.Pi.init !== "function") {
+        setStatus("Pi SDK is unavailable. Open this application in Pi Browser and try again.", "error");
+        loginButton.disabled = true;
+        return;
+      }
+
+      try {
+        await window.Pi.init({ version: "2.0" });
+        piReady = true;
+        loginButton.disabled = false;
+        setStatus("Pi SDK initialized. You can sign in using Pi Browser.");
+      } catch (error) {
+        console.error("Pi initialization failed:", error);
+        setStatus("Pi initialization failed. Please reload the application in Pi Browser.", "error");
+        loginButton.disabled = true;
+      }
+    }
+
+    async function exchangeAccessToken(accessToken) {
+      if (typeof accessToken !== "string" || accessToken.length === 0) {
+        throw new Error("Pi did not provide a valid access token.");
+      }
+
+      if (exchangedAccessTokens.has(accessToken)) {
+        throw new Error("This Pi access token has already been exchanged in this page session. Please reload and sign in again if necessary.");
+      }
+
+      // Mark before the request so this token is never submitted twice
+      // by this page, including after a network failure.
+      exchangedAccessTokens.add(accessToken);
+
+      const response = await fetch(PI_LOGIN_URL, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({ accessToken: accessToken })
+      });
+
+      if (!response.ok) {
+        throw new Error("The MTSCC authentication service rejected the sign-in request (HTTP " + response.status + ").");
+      }
+
+      const result = await response.json();
+
+      if (
+        !result ||
+        typeof result.sessionToken !== "string" ||
+        !result.sessionToken ||
+        !result.user ||
+        typeof result.user.uid !== "string" ||
+        typeof result.user.username !== "string"
+      ) {
+        throw new Error("The authentication service returned an invalid session response.");
+      }
+
+      return result;
+    }
+
+    async function signInWithPi() {
+      if (authenticationInProgress) return;
+
+      if (!piReady || !window.Pi) {
+        setStatus("Pi is not ready. Please reload this page inside Pi Browser.", "error");
+        return;
+      }
+
+      authenticationInProgress = true;
+      loginButton.disabled = true;
+      setStatus("Connecting to Pi Network...");
+
+      try {
+        const authResult = await window.Pi.authenticate(
+          ["username"],
+          onIncompletePaymentFound
+        );
+
+        if (!authResult || !authResult.accessToken) {
+          throw new Error("Pi authentication did not return an access token.");
+        }
+
+        setStatus("Pi authentication successful. Verifying your account with MTSCC...");
+
+        // The browser's uid and username are not trusted.
+        // Only the backend response establishes the signed-in identity.
+        const backendResult = await exchangeAccessToken(authResult.accessToken);
+
+        sessionToken = backendResult.sessionToken;
+        authenticatedUser = {
+          uid: backendResult.user.uid,
+          username: backendResult.user.username
+        };
+
+        studentUsername.textContent = "Username: " + authenticatedUser.username;
+        studentUid.textContent = "Pi UID: " + authenticatedUser.uid;
+
+        studentDetails.style.display = "block";
+        logoutButton.style.display = "inline-flex";
+        loginButton.style.display = "none";
+
+        setStatus("You are successfully authenticated with MTSCC.", "success");
+
+        // Keep sessionToken in memory only. Do not put it in localStorage,
+        // sessionStorage, cookies, URLs or page markup.
+      } catch (error) {
+        console.error("Pi sign-in error:", error);
+        setStatus(error.message || "Sign-in failed. Please try again.", "error");
+      } finally {
+        authenticationInProgress = false;
+        if (!sessionToken) {
+          loginButton.disabled = false;
+        }
+      }
+    }
+
+    function signOut() {
+      sessionToken = null;
+      authenticatedUser = null;
+
+      studentDetails.style.display = "none";
+      logoutButton.style.display = "none";
+      loginButton.style.display = "inline-flex";
+      loginButton.disabled = !piReady;
+
+      studentUsername.textContent = "";
+      studentUid.textContent = "";
+
+      setStatus("You have signed out. Your in-memory session has been cleared.");
+    }
+
+    loginButton.addEventListener("click", signInWithPi);
+    logoutButton.addEventListener("click", signOut);
+
+    // Language selector
+    const languageSelect = document.getElementById("languageSelect");
+
+    function changeLanguage(language) {
+      document.documentElement.lang = language;
+      document.documentElement.dir = language === "ar" ? "rtl" : "ltr";
+
+      document.querySelectorAll("[data-" + language + "]").forEach(element => {
+        element.textContent = element.getAttribute("data-" + language);
+      });
+    }
+
+    languageSelect.addEventListener("change", event => {
+      changeLanguage(event.target.value);
+    });
+
+    // Mobile navigation
+    const menuButton = document.getElementById("menuButton");
+    const mainNav = document.getElementById("mainNav");
+
+    menuButton.addEventListener("click", () => {
+      mainNav.classList.toggle("open");
+    });
+
+    mainNav.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        mainNav.classList.remove("open");
+      });
+    });
+
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
+
+    // Initialize Pi before allowing authentication.
+    loginButton.disabled = true;
+    initializePi();
+  </script>
+</body>
+</html>
